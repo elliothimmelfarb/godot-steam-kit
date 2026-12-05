@@ -1,6 +1,6 @@
 ---
 name: godot
-description: Making, running and testing Godot 4 games from the command line with godot-steam-kit, on macOS or Windows. Read before creating a game, changing a game's code or scenes, running one, taking screenshots, or writing game tests.
+description: Making, running, and testing Godot 4 games from the command line with godot-steam-kit, on macOS or Windows. Read before creating a game, changing a game's code or scenes, running one, taking screenshots, or writing game tests.
 ---
 
 # Godot from the command line
@@ -37,7 +37,7 @@ Use the same version on every machine. Opening a project in a newer editor rewri
 
 ## Repo hygiene
 
-Commit `project.godot`, scenes, scripts, `*.import` files and `export_presets.cfg`. Never commit `.godot/`. Large binary art and audio: fine in git while small; switch to Git LFS before any single game passes about 200 MB.
+Commit `project.godot`, scenes, scripts, `*.import` files, and `export_presets.cfg`. Never commit `.godot/`. Large binary art and audio: fine in git while small; switch to Git LFS before any single game passes about 200 MB.
 
 ## Lessons
 

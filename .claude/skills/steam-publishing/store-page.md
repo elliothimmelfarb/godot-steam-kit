@@ -15,7 +15,7 @@ File stems are fixed so the checker finds them; `.png` or `.jpg`.
 | `library_header` | 920x430 | optional, falls back to header capsule |
 | `library_hero` | 3840x1240 | no text at all; keep the subject in the centred 860x380 |
 | `library_logo` | PNG with transparency, 1280 wide or 720 tall | logo only |
-| `screenshots/*` | 16:9, at least 1920x1080, at least 5 | gameplay only; no concept art, captions or awards |
+| `screenshots/*` | 16:9, at least 1920x1080, at least 5 | gameplay only; no concept art, captions, or awards |
 
 Sources: [standard assets](https://partner.steamgames.com/doc/store/assets/standard), [library assets](https://partner.steamgames.com/doc/store/assets/libraryassets). Client and community icons, and the trailer (optional but strongly helps), have their own pages under `/doc/store/assets`.
 
