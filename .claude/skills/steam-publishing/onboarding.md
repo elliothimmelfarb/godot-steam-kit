@@ -1,6 +1,6 @@
 # One-time onboarding: your company as a Steamworks partner
 
-Mostly the owner's hands, because it is agreements, money, bank, tax and identity. Your job: prepare every value, open the right page, and track state in `STUDIO.md`.
+Mostly the owner's hands, because it is agreements, money, bank, tax, and identity. Your job: prepare every value, open the right page, and track state in `STUDIO.md`.
 
 Valve's steps here have not been walked through with this kit. They come from Valve's docs.
 
@@ -25,7 +25,7 @@ Gather these first. The examples are fake.
 
 Order (from Valve): agreements, app fee, bank, tax interview, identity. Tax verification can take up to 30 days and tax info is locked while it runs, so get it right first time.
 
-You may drive a browser the owner has signed in to, to navigate, read status and fill non-secret fields like company name and address. The owner types the bank numbers, tax ID and identity documents, and accepts agreements and payment.
+You may drive a browser the owner has signed in to, to navigate, read status, and fill non-secret fields like company name and address. The owner types the bank numbers, tax ID, and identity documents, and accepts agreements and payment.
 
 ## When done
 

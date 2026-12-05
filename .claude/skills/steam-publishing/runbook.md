@@ -37,7 +37,7 @@ Phases 0 and 2 to 6 are written from Valve's docs. No game has gone through them
 
 ## Phase 5: release (the owner presses the button)
 
-When fee + 30 days, Coming Soon + 14 days and build approval have all passed, ask the owner to press "Release App" (or ask whether you may press it in the browser while they watch). Price must be set and approved in pricing beforehand (`store-page.md`).
+When fee + 30 days, Coming Soon + 14 days, and build approval have all passed, ask the owner to press "Release App" (or ask whether you may press it in the browser while they watch). Price must be set and approved in pricing beforehand (`store-page.md`).
 
 ## Phase 6: after release (you)
 
