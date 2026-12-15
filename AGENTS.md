@@ -6,19 +6,9 @@ A dependency-free Node CLI and a set of agent skills that take a Godot 4 project
 
 The kit has never done a real Steam upload. Do not say or imply otherwise in docs, commit messages, or reports. When a real upload happens, update the top of `README.md`, its "What isn't tested" list, and `.claude/skills/steam-publishing/SKILL.md`, and record what was learned in `builds.md`. Only list something as tested if it was run.
 
-## Layout
-
-- `steam-kit.mjs`: the CLI, with side effects. `lib.mjs`: pure helpers.
-- `versions.json`: the pinned Godot version, and the pinned GodotSteam tag, file, and SHA-256.
-- `godot/`: the bootstrap autoload and the export presets `init` copies into a game.
-- `templates/`: `LAUNCH.md`, copied by `init`, and `STUDIO.md`, copied by hand.
-- `test/`: `lib.test.mjs` for helpers, `cli.test.mjs` runs the CLI with fake `godot` and `steamcmd`.
-- `.claude/skills/`: `steam-publishing` and `godot`. Plain markdown, so any agent can read them. Start at each `SKILL.md`.
-
 ## Commands
 
-- `npm test`: run after any code change.
-- `node steam-kit.mjs`: prints the command list, which is the comment block at the top of `steam-kit.mjs`.
+- `npm test`: run after any code change. Tests use fake `godot` and `steamcmd`.
 
 ## Conventions
 
